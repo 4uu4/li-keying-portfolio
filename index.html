@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#faf9f5" />
+    <meta name="description" content="LI KEYING / 李可盈 — Product-minded Designer with an Experience-driven Perspective." />
+    <title>LI KEYING / 李可盈 — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳转到正文</a>
+    <header class="site-header">
+      <a class="brand" href="#hero" aria-label="LI KEYING，回到首页"><span class="brand-dot"></span><span>LI KEYING <i>/ 李可盈</i></span></a>
+      <nav class="chapter-nav" aria-label="章节导航">
+        <a class="nav-link is-active" data-nav="hero" href="#hero">01 封面</a>
+        <a class="nav-link" data-nav="dial" href="#dial">02 全部项目</a>
+        <a class="nav-link" data-nav="trajectory" href="#trajectory">03 能力演进</a>
+        <a class="nav-link" data-nav="about" href="#about">04 关于我</a>
+      </nav>
+      <button class="all-cases" type="button" data-open-index>全部作品 <span>(06)</span></button>
+      <button class="menu-toggle" type="button" aria-label="打开章节导航" aria-expanded="false">MENU <span>+</span></button>
+    </header>
+
+    <main id="main">
+      <section class="hero section-pad" id="hero" aria-labelledby="hero-title">
+        <div class="hero-meta mono"><p>个人作品档案 · 2024–2028<br />广东工业大学 · 体验设计方向</p><p class="meta-right">2024—2028 // 个人作品档案</p></div>
+        <div class="hero-stage" id="hero-stage">
+          <span class="hero-blue" aria-hidden="true"></span>
+          <h1 id="hero-title"><span class="hero-name">LI KEYING</span><span class="hero-portfolio"><i>PORT</i><b>FOLIO</b></span></h1>
+          <div class="hero-stamp" aria-label="Product thinking, experience design"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="stamp-circle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0" /></defs><text><textPath href="#stamp-circle">PRODUCT THINKING • EXPERIENCE DESIGN • </textPath></text></svg><span>28~24</span></div>
+        </div>
+        <div class="hero-footer"><div><p class="positioning">Product-minded Designer with an <em>Experience-driven</em> Perspective.</p><p class="hero-chinese">从用户场景与业务规则出发，将复杂需求拆解为可理解、可交互、可落地的产品系统。</p><span class="capability-pill">需求拆解</span></div><a class="explore-link" href="#dial">向下探索完整作品 <span>↓</span></a></div>
+      </section>
+
+      <section class="dial section-pad" id="dial" aria-labelledby="dial-title">
+        <div class="dial-heading"><div><p class="eyebrow mono">02 // PROJECT INDEX</p><h2 id="dial-title">全部项目 <span>[06]</span></h2></div></div>
+        <div class="dial-layout">
+          <div class="project-stage" aria-live="polite" aria-atomic="true"></div>
+          <div class="dial-wheel-zone" aria-label="项目旋转选择器：滚动滚轮、拖拽或选择项目切片" tabindex="0">
+            <div class="dial-nodes"></div>
+            <div class="dial-hint mono"><span>SCROLL / DRAG</span><span>↑ ↓</span></div>
+          </div>
+        </div>
+        <div class="dial-mobile-picker" aria-label="项目列表"></div>
+        <div class="dial-controls"><button type="button" data-project-step="-1" aria-label="上一个项目">←</button><span class="mono dial-count">01 / 06</span><button type="button" data-project-step="1" aria-label="下一个项目">→</button><span class="dial-control-label mono">ROTATE INDEX</span></div>
+      </section>
+
+      <section class="trajectory section-pad" id="trajectory" aria-labelledby="trajectory-title">
+        <header class="trajectory-heading"><p class="eyebrow mono">CAPABILITY TRAJECTORY</p><h2 id="trajectory-title">从体验设计到产品系统的演进路径</h2><p>理解“为什么做”与“系统如何运转”——向下滚动，沿克莱因蓝路径查看能力迁移轨迹。</p></header>
+        <div class="trajectory-canvas">
+          <svg class="trajectory-svg" viewBox="0 0 1000 1600" preserveAspectRatio="none" aria-hidden="true"><defs><mask id="trajectory-fade-mask"><rect width="1000" height="1600" fill="white"/><g class="trajectory-mask-zones" fill="#292929"></g></mask></defs><path class="trajectory-ghost" d="M500 0 C650 100 500 120 300 180 C100 250 350 310 500 400 C650 500 800 540 800 620 C800 700 630 730 500 800 C370 870 200 990 300 1100 C400 1210 650 1320 500 1400 C350 1480 650 1530 800 1570 L520 1600" /><path class="trajectory-active" mask="url(#trajectory-fade-mask)" d="M500 0 C650 100 500 120 300 180 C100 250 350 310 500 400 C650 500 800 540 800 620 C800 700 630 730 500 800 C370 870 200 990 300 1100 C400 1210 650 1320 500 1400 C350 1480 650 1530 800 1570 L520 1600" /></svg>
+          <div class="trajectory-stages">
+            <article class="trajectory-stage stage-one reveal"><div class="stage-copy"><p class="eyebrow mono">STAGE 01 / 2024 · SPATIAL &amp; EXPERIENCE FOUNDATION</p><h3>用户研究、空间体量与交互原型思维</h3><p>于广东工业大学建立体验设计方法论，涵盖实体人机交互（Hubba Bubble 公共座椅）到多用户情境（家庭投影协作系统）的洞察与落地能力。</p></div><div class="stage-porthole" data-stage-art="space"></div></article>
+            <article class="trajectory-stage stage-two reveal"><div class="stage-copy"><p class="eyebrow mono">STAGE 02 / 2025 · SERVICE SYSTEMS &amp; GAMIFICATION</p><h3>复杂服务动线、游戏化机制与软硬件联动</h3><p>运用系统图谱优化校园取件效率（ParcelFlow），规划多方参与动线（银林生态农场），并通过 ESP32 与 3D 交互落地夜间行为干预产品（别点了）。</p></div><div class="stage-porthole" data-stage-art="service"></div></article>
+            <article class="trajectory-stage stage-three reveal"><div class="stage-copy"><p class="eyebrow mono">STAGE 03 / 2026 · B2B HARDWARE UX &amp; ARCHITECTURE</p><h3>工程需求澄清、状态机定义与官网全链路落地</h3><p>在 SINAVE 实习期间主导 RC Master 无人机遥控器设置系统信息架构与 16 通道/LoRa 状态规则梳理，并借助 AI Coding 推进 SINAVE 企业官网架构与上线。</p></div><div class="stage-porthole" data-stage-art="hardware"></div></article>
+            <article class="trajectory-stage stage-four reveal"><div class="stage-copy"><p class="eyebrow mono">STAGE 04 / 2026–28 · AI PRODUCT WORKFLOWS &amp; PROTOTYPING</p><h3>情境数据关联、决策辅助与 AI 敏捷开发</h3><p>围绕“这个商品适不适合我”搭建 AI 个性化购物决策助手（React + Vite 原型及 100 条模拟评论验证），持续探索 JobLens AI 等求职决策工作流。</p></div><div class="stage-porthole" data-stage-art="ai"></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about" aria-labelledby="about-title"><div class="about-main"><p class="eyebrow mono">ABOUT // HOW I THINK</p><h2 id="about-title">关于我，<br /><em>与我的产品思考。</em></h2><div class="about-copy"><p>我就读于广东工业大学工业设计专业（体验设计方向），2024 级本科，2028 届。</p><p>发现真实用户问题 → 拆解业务与系统逻辑 → 定义信息架构与状态规则 → 快速构建可交互原型验证。</p></div></div><div class="about-details"><div><p class="eyebrow mono">教育背景</p><p>广东工业大学 · 工业设计专业（体验设计方向）<br />2024 级本科 · 2028 届</p></div><div><p class="eyebrow mono">设计工具与开发</p><p>Figma · Axure RP · 墨刀 · Photoshop · Illustrator · React + Vite · Codex · Midjourney / 即梦 / Recraft</p></div><div><p class="eyebrow mono">核心方法论</p><p>发现问题，梳理规则，把复杂流程转成清晰可验证的产品体验。</p></div></div><footer class="site-footer mono"><a href="#hero">李可盈 · LI KEYING</a><a href="#hero">回到顶部 ↑</a></footer></section>
+    </main>
+
+    <dialog class="case-dialog" aria-labelledby="case-dialog-title"><button class="dialog-close" type="button" aria-label="关闭项目详情">×</button><p class="eyebrow mono" data-dialog-index></p><div class="dialog-content"></div><p class="dialog-note">项目详情、研究过程与成果内容将在真实资料补充后更新。</p></dialog>
+    <div class="cursor-dot" aria-hidden="true"></div>
+  </body>
+</html>
+
