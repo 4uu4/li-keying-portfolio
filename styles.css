@@ -137,4 +137,4 @@
 .stage-visual.has-image .main-art-placeholder{display:none}.dialog-visual img{width:100%;height:100%;object-fit:contain;display:block}
 @media(min-width:1051px){.dial-layout{grid-template-columns:minmax(0,1fr) minmax(480px,.95fr)}}
 @media(min-width:701px) and (max-width:1050px){.dial-layout{grid-template-columns:minmax(0,1fr) minmax(400px,.95fr)}}
-
+.stage-visual,.stage-visual.has-image{background:transparent!important;filter:none!important;opacity:1!important;isolation:auto}.stage-visual.has-image .stage-image{display:block;opacity:1!important;visibility:visible!important;filter:none!important;mix-blend-mode:normal!important;mask:none!important;-webkit-mask:none!important;clip-path:none!important;animation:none!important}
