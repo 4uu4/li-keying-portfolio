@@ -1,9 +1,8 @@
 .site-runtime/
 node_modules/
+.pnpm-store/
+vendor/
 .server-4175.*.log
-server.js
-package.json
 preview-site.cmd
 start-site.ps1
 watch-site.ps1
-

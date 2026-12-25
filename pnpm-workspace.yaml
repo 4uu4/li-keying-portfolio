@@ -1,0 +1,7 @@
+packages:
+  - .
+enableGlobalVirtualStore: false
+verifyDepsBeforeRun: false
+storeDir: .pnpm-store
+allowBuilds:
+  esbuild: true

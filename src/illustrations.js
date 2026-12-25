@@ -22,4 +22,3 @@ export function stageIllustration(kind) {
   const project = { space: '09', service: '06', hardware: '01', ai: '02' }[kind] || '01';
   return projectIllustration(project, 'stage-art');
 }
-
